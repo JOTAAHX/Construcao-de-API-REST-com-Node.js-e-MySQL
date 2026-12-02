@@ -1,7 +1,7 @@
 # API REST com Node.js, MySQL e Arquitetura MVC
 
 **Aluno:** João Pedro Gonçalves  
-**Turma:** SE-3A-N-MTEC-N Desenvolvimento de Sistemas-222-20260  
+**Turma:** 3°NDM
 **Disciplina:** Programação Web III (PW3)
 
 Projeto da Atividade Prática 02: refatoração de uma API REST para arquitetura MVC com Node.js, Express e MySQL.
